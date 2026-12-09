@@ -11,4 +11,5 @@ public class NewWeek4Lab {
 
         int area = 10^2 + 2 * 10 * 7.5;
         System.out.printf("The area of the pyramid is is %.2f\n", totalArea);
+    }
 }
